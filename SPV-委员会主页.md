@@ -13,7 +13,9 @@
 
  *  写作委员会（副大委员会级别）[写作委员会日志](https://github.com/shadowpv/spvwiki/issues/6)  Cs
  *  挪督委（副大委员会级别）[挪督委日志](https://github.com/shadowpv/spvwiki/issues/5)  Kio
+ *  正音委员会 [正音手册](https://shimo.im/sheets/RKAWVn4Gv4C4Vk8X/MODOC) 小胖
  *  香烤委员会 小挪
+
  *  瑞迪克莱尔 Rebecca 
      * 瑞迪Kio勒司 Kio
          * 一处 聂处
