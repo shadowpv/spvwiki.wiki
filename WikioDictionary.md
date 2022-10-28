@@ -11,4 +11,4 @@
 * 无尽的远方，无情的人们，都与kio有关。
 * Kial kio estas tiom kio. （大意：“为什么什么是什么”或“Kio为什么这么kio”）
 * “我是波士的磨难。”——kio
-* Nuu kio mo nuu zik.
+* Nuu kio muu nuu zik.
